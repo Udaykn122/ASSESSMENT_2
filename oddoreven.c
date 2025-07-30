@@ -9,3 +9,6 @@ printf("Enter an integer: ");
     } else {
   printf("%d is an odd number.\n", num);
     }
+
+    return 0;
+}
