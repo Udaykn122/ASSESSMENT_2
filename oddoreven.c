@@ -12,3 +12,5 @@ printf("Enter an integer: ");
 
     return 0;
 }
+//added l;inw with B1
+
