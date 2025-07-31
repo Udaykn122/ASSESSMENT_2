@@ -12,3 +12,4 @@ printf("Enter an integer: ");
 
     return 0;
 }
+//adeed line with B1
