@@ -7,10 +7,14 @@ printf("Enter an integer: ");
   if (num % 2 == 0) {
  printf("%d is an even number.\n", num);
     } else {
-  printf("%d is an odd number.\n", num);
+  printf("%d is an odd number.\n"num);
     }
 
     return 0;
 }
 
-//adeed line with B1
+
+//adeed line with B2
+//added with B3
+
+
